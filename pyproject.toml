@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dockspot"
+version = "1.0.0"
+description = "Find the best place for a robot vacuum's dock on a floor plan."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Avish Khan" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+dockspot = "dockspot.cli:main"
+
+[tool.setuptools]
+packages = ["dockspot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
